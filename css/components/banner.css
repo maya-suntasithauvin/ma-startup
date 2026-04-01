@@ -1,0 +1,25 @@
+.banner {
+  /* On utilise ta nouvelle photo.avif */
+  background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('../../images/photo.avif');
+  background-size: cover;    
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+  color: white;
+}
+
+.banner h1 {
+  /* Voici le rose pâle qui se marie bien avec le fond */
+  color: #F7CAC9; 
+  font-size: 60px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  font-family: 'Roboto', sans-serif;
+}
+
+.banner h2 {
+  font-size: 30px;
+  font-weight: lighter;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}

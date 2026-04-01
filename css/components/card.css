@@ -1,0 +1,28 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap; /* Les cartes passent à la ligne si l'écran est petit */
+}
+
+.card {
+  display: flex;
+  align-items: center; /* Aligne l'image et le texte verticalement */
+  justify-content: space-between;
+  padding: 20px;
+  margin: 10px;
+  flex-basis: 250px; /* Largeur de base minimale d'une carte */
+  flex-grow: 1;      /* La carte s'étire pour remplir l'espace */
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+
+.card img {
+  width: 150px;
+  border-radius: 3px;
+}
+
+.card h3 {
+  flex-grow: 1; /* Le titre prend tout l'espace restant */
+  padding-left: 20px;
+  margin: 0;
+}
